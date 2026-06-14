@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #A78BFA;
+  --secondary: #F9A8D4;
+  --accent: #C4B5FD;
+  --bg: #FFF7FB;
+  --text: #374151;
+  --card: #FFFFFF;
+}
+
+[data-theme="blossom"] {
+  --primary: #F472B6;
+  --secondary: #FCA5A5;
+  --accent: #FBD0E7;
+  --bg: #FFF5F7;
+}
+
+[data-theme="softpurple"] {
+  --primary: #8B5CF6;
+  --secondary: #A78BFA;
+  --accent: #DDD6FE;
+  --bg: #F8F5FF;
+}
+
+[data-theme="ocean"] {
+  --primary: #60A5FA;
+  --secondary: #93C5FD;
+  --accent: #BFDBFE;
+  --bg: #F5F8FF;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.font-display { font-family: 'Playfair Display', serif; }
+
+.luna-card {
+  background: white;
+  border-radius: 1.25rem;
+  box-shadow: 0 1px 16px rgba(167, 139, 250, 0.10);
+  border: 1px solid rgba(196, 181, 253, 0.18);
+}
+
+.luna-gradient {
+  background: linear-gradient(135deg, #A78BFA 0%, #F9A8D4 100%);
+}
+
+.luna-gradient-soft {
+  background: linear-gradient(135deg, rgba(167,139,250,0.12) 0%, rgba(249,168,212,0.12) 100%);
+}
+
+.luna-btn {
+  background: linear-gradient(135deg, #A78BFA 0%, #C4B5FD 100%);
+  color: white;
+  border: none;
+  border-radius: 0.875rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(167, 139, 250, 0.35);
+}
+
+.luna-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(167, 139, 250, 0.45);
+}
+
+.luna-btn:active { transform: translateY(0); }
+
+.luna-btn-outline {
+  background: transparent;
+  color: #A78BFA;
+  border: 2px solid #A78BFA;
+  border-radius: 0.875rem;
+  padding: 0.625rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.luna-btn-outline:hover {
+  background: rgba(167,139,250,0.08);
+}
+
+.luna-input {
+  width: 100%;
+  border: 1.5px solid rgba(196, 181, 253, 0.5);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  color: #374151;
+  background: white;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.luna-input:focus {
+  border-color: #A78BFA;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.12);
+}
+
+.luna-textarea {
+  width: 100%;
+  border: 1.5px solid rgba(196, 181, 253, 0.5);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  color: #374151;
+  background: white;
+  outline: none;
+  resize: vertical;
+  min-height: 100px;
+  transition: border-color 0.2s;
+}
+
+.luna-textarea:focus {
+  border-color: #A78BFA;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.12);
+}
+
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+
+.bottom-nav-item { transition: all 0.2s ease; }
+.bottom-nav-item.active { color: #A78BFA; }
+
+/* Page transitions */
+.page-enter { opacity: 0; transform: translateY(8px); }
+.page-enter-active { opacity: 1; transform: translateY(0); transition: all 0.3s ease; }
