@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useApp } from '../../context/AppContext';
-import { formatDate, getMoodByKey, getSymptomByKey } from '../../utils';
+import { useApp } from '../context/AppContext';
+import { formatDate, getMoodByKey, getSymptomByKey } from '../utils';
 
 const DAYS = ['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'];
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];

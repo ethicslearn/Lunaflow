@@ -6,8 +6,8 @@ import {
   ArcElement, Title, Tooltip, Legend, Filler
 } from 'chart.js';
 import { Bar, Line, Doughnut } from 'react-chartjs-2';
-import { useApp } from '../../context/AppContext';
-import { MOODS, SYMPTOMS, FLOW_LEVELS, getMoodByKey } from '../../utils';
+import { useApp } from '../context/AppContext';
+import { MOODS, SYMPTOMS, FLOW_LEVELS, getMoodByKey } from '../utils';
 
 ChartJS.register(CategoryScale, LinearScale, BarElement, LineElement, PointElement, ArcElement, Title, Tooltip, Legend, Filler);
 

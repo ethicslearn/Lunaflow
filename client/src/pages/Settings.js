@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { useApp } from '../../context/AppContext';
-import { THEMES, exportData } from '../../utils';
+import { useApp } from '../context/AppContext';
+import { THEMES, exportData } from '../utils';
 import { MdDownload, MdUpload, MdWarning } from 'react-icons/md';
 
 export default function Settings() {

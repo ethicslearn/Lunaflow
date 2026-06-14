@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useSearchParams } from 'react-router-dom';
-import { useApp } from '../../context/AppContext';
-import { journalAPI } from '../../services/api';
-import { formatDate, today } from '../../utils';
+import { useApp } from '../context/AppContext';
+import { journalAPI } from '../services/api';
+import { formatDate, today } from '../utils';
 import { MdDelete, MdEdit, MdSearch, MdClose } from 'react-icons/md';
 
 export default function Journal() {

@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useSearchParams } from 'react-router-dom';
-import { useApp } from '../../context/AppContext';
-import { periodsAPI, moodsAPI, symptomsAPI, flowAPI } from '../../services/api';
-import { formatDate, formatDateInput, today, MOODS, SYMPTOMS, FLOW_LEVELS, getMoodByKey, getSymptomByKey, getFlowByKey } from '../../utils';
+import { useApp } from '../context/AppContext';
+import { periodsAPI, moodsAPI, symptomsAPI, flowAPI } from '../services/api';
+import { formatDate, formatDateInput, today, MOODS, SYMPTOMS, FLOW_LEVELS, getMoodByKey, getSymptomByKey, getFlowByKey } from '../utils';
 import { MdDelete, MdEdit } from 'react-icons/md';
 
 const TABS = [

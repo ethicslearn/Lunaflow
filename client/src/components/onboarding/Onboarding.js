@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useApp } from '../context/AppContext';
-import { THEMES, formatDateInput, today } from '../utils';
+import { useApp } from '../../context/AppContext';
+import { THEMES, formatDateInput, today } from '../../utils';
 
 const steps = ['name', 'lastPeriod', 'cycleLength', 'periodLength', 'theme'];
 

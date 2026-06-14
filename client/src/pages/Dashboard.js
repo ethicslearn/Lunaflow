@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
-import { useApp } from '../../context/AppContext';
-import { formatDate, CYCLE_PHASES, getMoodByKey, MOODS } from '../../utils';
-import { moodsAPI } from '../../services/api';
+import { useApp } from '../context/AppContext';
+import { formatDate, CYCLE_PHASES, getMoodByKey, MOODS } from '../utils';
+import { moodsAPI } from '../services/api';
 import { MdSettings } from 'react-icons/md';
 
 const cardVariants = {
